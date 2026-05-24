@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - YEBOUE Raymond</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background:#0d6efd;
+            color:white;
+            padding:20px;
+            position:sticky;
+            top:0;
+        }
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+            gap:20px;
+        }
+
+        nav a{
+            text-decoration:none;
+            color:white;
+            font-weight:bold;
+        }
+
+        section{
+            padding:50px 20px;
+            background:white;
+            margin:20px;
+            border-radius:10px;
+        }
+
+        h2{
+            margin-bottom:20px;
+            color:#0d6efd;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:20px;
+        }
+
+        table, th, td{
+            border:1px solid #ccc;
+        }
+
+        th, td{
+            padding:12px;
+            text-align:left;
+        }
+
+        form{
+            display:flex;
+            flex-direction:column;
+            gap:15px;
+        }
+
+        input, textarea{
+            padding:10px;
+            border:1px solid #ccc;
+            border-radius:5px;
+        }
+
+        button{
+            background:#0d6efd;
+            color:white;
+            border:none;
+            padding:12px;
+            cursor:pointer;
+            border-radius:5px;
+        }
+
+        button:hover{
+            background:#084298;
+        }
+
+        footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:20px;
+        }
+
+        .hero{
+            text-align:center;
+            padding:80px 20px;
+            background:#e9f2ff;
+        }
+
+        .hero h1{
+            font-size:40px;
+            margin-bottom:10px;
+        }
+
+        .video-container{
+            margin-top:20px;
+            text-align:center;
+        }
+
+        audio{
+            margin-top:20px;
+            width:100%;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <h1>Portfoli YEBOUE RAYMOND</h1>
+
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">A Propos</a></li>
+                <li><a href="#emploi">Emploi</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SECTION ACCUEIL -->
+    <main>
+
+        <section id="accueil" class="hero">
+            <h1>Bienvenue sur mon Portfolio</h1>
+            <p>
+                Développeur Web passionné par le HTML, CSS et JavaScript.
+            </p>
+
+            <!-- VIDEO -->
+            <div class="video-container">
+                <video width="600" controls>
+                    <source src="video-presentation.mp4" type="video/mp4">
+                    Votre navigateur ne supporte pas la vidéo.
+                </video>
+            </div>
+
+            <!-- AUDIO -->
+            <audio controls>
+                <source src="audio-presentation.mp3" type="audio/mpeg">
+                Votre navigateur ne supporte pas l'audio.
+            </audio>
+        </section>
+
+        <!-- SECTION A PROPOS -->
+        <section id="apropos">
+            <h2>A Propos</h2>
+
+            <p>
+                Je suis un développeur web spécialisé dans la création
+                d'applications et de sites internet modernes.
+            </p>
+
+            <br>
+
+            <h3>Mes compétences :</h3>
+
+            <!-- LISTE -->
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>PHP & MySQL</li>
+            </ul>
+        </section>
+
+        <!-- SECTION EMPLOI -->
+        <section id="emploi">
+            <h2>Emploi</h2>
+
+            <p>Voici mes expériences professionnelles :</p>
+
+            <!-- TABLEAU -->
+            <table>
+                <thead>
+                    <tr>
+                        <th>Année</th>
+                        <th>Entreprise</th>
+                        <th>Poste</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>2024</td>
+                        <td>Tech Solutions</td>
+                        <td>Développeur Front-End</td>
+                    </tr>
+
+                    <tr>
+                        <td>2023</td>
+                        <td>Digital Web</td>
+                        <td>Intégrateur Web</td>
+                    </tr>
+
+                    <tr>
+                        <td>2022</td>
+                        <td>Freelance</td>
+                        <td>Développeur Web</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- SECTION CV -->
+        <section id="cv">
+            <h2>CV</h2>
+
+            <p>
+                Télécharger mon CV :
+            </p>
+
+            <!-- LIEN LOCAL -->
+            <a href="cv-jean-raymond.pdf" download>
+                Télécharger le CV PDF
+            </a>
+
+            <br><br>
+
+            <h3>Formations :</h3>
+
+            <ol>
+                <li>Licence Informatique</li>
+                <li>Formation Développement Web</li>
+                <li>Certification JavaScript</li>
+            </ol>
+        </section>
+
+        <!-- SECTION CONTACT -->
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <!-- FORMULAIRE HTML -->
+            <form action="#" method="post">
+
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="sujet">Sujet :</label>
+                <input type="text" id="sujet" name="sujet">
+
+                <label for="message">Message :</label>
+                <textarea id="message" name="message" rows="5"></textarea>
+
+                <button type="submit">Envoyer</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © 2026 Mon Portfolio - Tous droits réservés - YEBOUE N'GUESSAN JEAN RAYMOND
+        </p>
+    </footer>
+
+</body>
+</html>
